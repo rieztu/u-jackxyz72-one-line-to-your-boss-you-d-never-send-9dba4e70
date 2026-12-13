@@ -6,7 +6,7 @@ from pathlib import Path
 
 LINE = (
     "I loved how my 11pm fix became your 'leadership call' in the "
-    "morning standup — next time, could my name at least make the guest list?"
+    "morning standup — next time, could my name at least get a guest-list spot?"
 )
 
 
